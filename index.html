@@ -1,0 +1,211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SAHIL SHARE - A simple, fast and easy file sharing platform for Windows, Android and iPhone.">
+  <meta name="theme-color" content="#090d1b">
+  <title>SAHIL SHARE | Share Without Limits</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #090d1b;
+      color: #f4f6ff;
+      min-height: 100vh;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 8%;
+      border-bottom: 1px solid #202943;
+    }
+    .logo { font-size: 24px; font-weight: 800; letter-spacing: 1px; }
+    .logo span { color: #7185ff; }
+    nav a {
+      color: #b9c2d9;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 14px;
+    }
+    nav a:hover { color: #8797ff; }
+    .hero {
+      text-align: center;
+      padding: 95px 20px 65px;
+      background: radial-gradient(ellipse at top, #202b65 0%, #090d1b 65%);
+    }
+    .tag {
+      display: inline-block;
+      border: 1px solid #4656a9;
+      color: #aebaff;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 12px;
+      margin-bottom: 25px;
+    }
+    h1 { font-size: clamp(38px, 7vw, 68px); margin-bottom: 18px; }
+    h1 span {
+      background: linear-gradient(90deg, #6685ff, #c07aff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero p {
+      color: #aab4cc;
+      max-width: 600px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 16px;
+    }
+    .primary {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 27px;
+      border-radius: 10px;
+      background: linear-gradient(100deg, #526eff, #9255dc);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .section { padding: 65px 8%; text-align: center; }
+    .section h2 { font-size: 32px; margin-bottom: 12px; }
+    .subtitle { color: #9ba8c3; line-height: 1.7; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 38px;
+    }
+    .card {
+      background: #111a30;
+      border: 1px solid #293654;
+      border-radius: 17px;
+      padding: 32px 22px;
+      transition: .25s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #7185ff;
+    }
+    .symbol { font-size: 43px; margin-bottom: 18px; }
+    .card h3 { font-size: 21px; margin-bottom: 12px; }
+    .card p { color: #9ba8c3; line-height: 1.6; font-size: 14px; }
+    .status {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 9px 17px;
+      border-radius: 8px;
+      background: #252b43;
+      color: #bdc8ff;
+      font-size: 12px;
+      font-weight: bold;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-top: 35px;
+    }
+    .feature {
+      background: #111a30;
+      padding: 23px;
+      border-radius: 12px;
+      border: 1px solid #293654;
+    }
+    .feature h3 { margin-bottom: 10px; font-size: 17px; }
+    .feature p { color: #9ba8c3; font-size: 13px; line-height: 1.6; }
+    footer {
+      text-align: center;
+      padding: 28px 15px;
+      border-top: 1px solid #202943;
+      color: #8490a9;
+      font-size: 13px;
+    }
+    @media(max-width: 700px) {
+      header { padding: 18px 5%; }
+      nav a { margin-left: 10px; font-size: 12px; }
+      .cards, .features { grid-template-columns: 1fr; }
+      .hero { padding-top: 70px; }
+      .section { padding: 50px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">SAHIL <span>SHARE.</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#downloads">Downloads</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="tag">✦ SIMPLE • FAST • EASY</div>
+      <h1>Share Files.<br><span>Share Freedom.</span></h1>
+      <p>
+        Welcome to SAHIL SHARE. Your future destination
+        for simple and convenient file sharing across
+        Windows, Android and iPhone.
+      </p>
+      <a class="primary" href="#downloads">Explore Downloads ↓</a>
+    </section>
+
+    <section class="section" id="downloads">
+      <h2>Download Center</h2>
+      <p class="subtitle">Choose your platform and stay tuned for launch.</p>
+
+      <div class="cards">
+        <div class="card">
+          <div class="symbol">🖥️</div>
+          <h3>Windows</h3>
+          <p>SAHIL SHARE for Windows computers and laptops.</p>
+          <div class="status">COMING SOON</div>
+        </div>
+
+        <div class="card">
+          <div class="symbol">📱</div>
+          <h3>Android</h3>
+          <p>SAHIL SHARE for Android smartphones and tablets.</p>
+          <div class="status">COMING SOON</div>
+        </div>
+
+        <div class="card">
+          <div class="symbol">🍎</div>
+          <h3>iPhone</h3>
+          <p>SAHIL SHARE for iPhone and compatible iOS devices.</p>
+          <div class="status">COMING SOON</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <h2>Our Vision</h2>
+      <p class="subtitle">
+        One platform. Three ecosystems. A simpler way to share.
+      </p>
+      <div class="features">
+        <div class="feature">
+          <h3>⚡ Fast & Simple</h3>
+          <p>Designed with a clean and easy user experience in mind.</p>
+        </div>
+        <div class="feature">
+          <h3>🔒 Privacy Focused</h3>
+          <p>Our future vision prioritizes private, local file transfers.</p>
+        </div>
+        <div class="feature">
+          <h3>🌐 Cross Platform</h3>
+          <p>A shared vision for Windows, Android and iPhone.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 SAHIL SHARE. Created by SAHIL.</p>
+    <p style="margin-top:8px">Made with a vision to connect devices.</p>
+  </footer>
+</body>
+</html>
